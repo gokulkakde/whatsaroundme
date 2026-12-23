@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="50%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#fed7aa"/>
+    </linearGradient>
+    <linearGradient id="pot1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c2410c"/>
+      <stop offset="45%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </linearGradient>
+    <linearGradient id="pot2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg7)"/>
+  <!-- Warm glowing sun / evening backdrop -->
+  <circle cx="400" cy="186" r="158" fill="#fb923c" fill-opacity="0.22"/>
+  <circle cx="400" cy="186" r="108" fill="#fff7ed" fill-opacity="0.5"/>
+  <!-- Hanging paper lanterns and string lights -->
+  <path d="M0 54Q200 112 400 66T800 56" fill="none" stroke="#92400e" stroke-width="2.5"/>
+  <g>
+    <ellipse cx="118" cy="112" rx="26" ry="32" fill="#f43f5e"/>
+    <path d="M98 112h40M102 98h32M102 126h32" stroke="#ffe4e6" stroke-width="2"/>
+    <rect x="110" y="76" width="16" height="8" rx="2" fill="#fbbf24"/>
+    <path d="M118 144v20" stroke="#fbbf24" stroke-width="3"/>
+
+    <ellipse cx="268" cy="108" rx="22" ry="27" fill="#7c3aed"/>
+    <path d="M250 108h36M254 96h28M254 120h28" stroke="#ede9fe" stroke-width="2"/>
+    <rect x="261" y="77" width="14" height="7" rx="2" fill="#fbbf24"/>
+    <path d="M268 135v18" stroke="#fbbf24" stroke-width="3"/>
+
+    <ellipse cx="536" cy="96" rx="24" ry="30" fill="#0d9488"/>
+    <path d="M516 96h40M520 83h32M520 109h32" stroke="#ccfbf1" stroke-width="2"/>
+    <rect x="528" y="62" width="16" height="8" rx="2" fill="#fbbf24"/>
+    <path d="M536 126v18" stroke="#fbbf24" stroke-width="3"/>
+
+    <ellipse cx="690" cy="106" rx="27" ry="33" fill="#ea580c"/>
+    <path d="M667 106h46M671 91h38M671 121h38" stroke="#ffedd5" stroke-width="2"/>
+    <rect x="681" y="68" width="18" height="9" rx="2" fill="#fbbf24"/>
+    <path d="M690 139v20" stroke="#fbbf24" stroke-width="3"/>
+  </g>
+  <!-- Artisan stall table with patterned woven runner -->
+  <rect x="0" y="344" width="800" height="106" fill="#78350f"/>
+  <rect x="0" y="344" width="800" height="22" fill="#f97316"/>
+  <path d="M0 355h800" stroke="#fef08a" stroke-width="4" stroke-dasharray="18 14"/>
+  <!-- Handwoven folded textiles on left -->
+  <rect x="76" y="310" width="146" height="34" rx="8" fill="#db2777"/>
+  <rect x="86" y="282" width="128" height="30" rx="8" fill="#0d9488"/>
+  <rect x="98" y="256" width="104" height="28" rx="8" fill="#f59e0b"/>
+  <path d="M76 327h146M86 297h128M98 270h104" stroke="#fef3c7" stroke-width="3" stroke-dasharray="10 8"/>
+  <!-- Painted terracotta pottery center -->
+  <g transform="translate(278,186)">
+    <rect x="44" y="0" width="58" height="20" rx="8" fill="#b45309"/>
+    <ellipse cx="73" cy="96" rx="68" ry="66" fill="url(#pot1)"/>
+    <path d="M12 86h122M12 108h122" stroke="#fef08a" stroke-width="4" stroke-dasharray="12 10"/>
+    <path d="M22 68c16 14 34 14 51 0 17 14 35 14 51 0" fill="none" stroke="#ffedd5" stroke-width="3.5"/>
+  </g>
+  <!-- Tall painted indigo vase -->
+  <g transform="translate(454,158)">
+    <rect x="26" y="0" width="44" height="44" rx="10" fill="#4338ca"/>
+    <ellipse cx="48" cy="112" rx="48" ry="78" fill="url(#pot2)"/>
+    <path d="M4 96h88M4 128h88" stroke="#fde047" stroke-width="4" stroke-dasharray="8 8"/>
+    <circle cx="48" cy="112" r="12" fill="none" stroke="#fef3c7" stroke-width="3"/>
+  </g>
+  <!-- Decorative brass lamp / diya on right -->
+  <g transform="translate(612,276)">
+    <path d="M44 0c9 14 14 22 14 31a14 14 0 1 1-28 0c0-9 5-17 14-31z" fill="#fb923c"/>
+    <path d="M44 12c4 7 6 11 6 16a6 6 0 1 1-12 0c0-5 2-9 6-16z" fill="#fef08a"/>
+    <path d="M4 44c18-6 62-6 80 0-5 16-20 26-40 26S9 60 4 44z" fill="#d97706" stroke="#78350f" stroke-width="3"/>
+  </g>
+</svg>

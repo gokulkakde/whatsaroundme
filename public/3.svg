@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="50%" stop-color="#ffedd5"/>
+      <stop offset="100%" stop-color="#fed7aa"/>
+    </linearGradient>
+    <linearGradient id="thali" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="puri" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <radialGradient id="dal" cx="0.4" cy="0.35" r="0.65">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <!-- Festive marigold canopy bunting at top -->
+  <path d="M0 0h800v36c-55 32-110 32-160 0-55 32-110 32-160 0-55 32-110 32-160 0-55 32-110 32-160 0-55 32-110 32-160 0z" fill="#ea580c"/>
+  <path d="M0 24c48 36 112 36 160 0 48 36 112 36 160 0 48 36 112 36 160 0 48 36 112 36 160 0 48 36 112 36 160 0" fill="none" stroke="#fbbf24" stroke-width="6" stroke-dasharray="14 8"/>
+  <!-- Marigold circles -->
+  <g>
+    <circle cx="80" cy="48" r="10" fill="#ff952d"/><circle cx="240" cy="48" r="10" fill="#facc15"/>
+    <circle cx="400" cy="48" r="10" fill="#ff952d"/><circle cx="560" cy="48" r="10" fill="#facc15"/>
+    <circle cx="720" cy="48" r="10" fill="#ff952d"/>
+  </g>
+  <!-- Warm wooden serving table -->
+  <rect x="0" y="346" width="800" height="104" fill="#9a3412" fill-opacity="0.16"/>
+  <!-- Large traditional stainless steel serving handi / community pot in center background -->
+  <ellipse cx="400" cy="238" rx="188" ry="126" fill="none" stroke="#fb923c" stroke-opacity="0.22" stroke-width="28"/>
+  <!-- Main stainless steel Bhandara thali -->
+  <ellipse cx="400" cy="260" rx="224" ry="152" fill="#7c2d12" fill-opacity="0.15"/>
+  <ellipse cx="400" cy="248" rx="216" ry="146" fill="url(#thali)" stroke="#64748b" stroke-width="3"/>
+  <ellipse cx="400" cy="248" rx="188" ry="124" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <!-- Fluffy steamed rice mound -->
+  <ellipse cx="322" cy="288" rx="76" ry="52" fill="#fffdf7" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M276 286c14-14 34-18 54-12M292 304c18-10 38-8 56 0M314 268c12-6 26-4 38 4" fill="none" stroke="#fde68a" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Golden puffed puris -->
+  <ellipse cx="486" cy="280" rx="58" ry="44" fill="url(#puri)" stroke="#b45309" stroke-width="2"/>
+  <ellipse cx="516" cy="248" rx="54" ry="40" fill="url(#puri)" stroke="#b45309" stroke-width="2"/>
+  <ellipse cx="480" cy="252" rx="30" ry="16" fill="#fef08a" fill-opacity="0.45"/>
+  <!-- Katori 1: Dal -->
+  <circle cx="308" cy="198" r="46" fill="#cbd5e1" stroke="#64748b" stroke-width="2.5"/>
+  <circle cx="308" cy="198" r="38" fill="url(#dal)"/>
+  <circle cx="298" cy="192" r="4" fill="#dc2626"/>
+  <circle cx="318" cy="204" r="3" fill="#16a34a"/>
+  <!-- Katori 2: Sabzi -->
+  <circle cx="406" cy="176" r="44" fill="#cbd5e1" stroke="#64748b" stroke-width="2.5"/>
+  <circle cx="406" cy="176" r="36" fill="#ea580c"/>
+  <circle cx="394" cy="170" r="8" fill="#16a34a"/>
+  <circle cx="416" cy="182" r="7" fill="#facc15"/>
+  <circle cx="414" cy="166" r="6" fill="#16a34a"/>
+  <circle cx="394" cy="184" r="5" fill="#fef08a"/>
+  <!-- Katori 3: Sweet Halwa / Prasad -->
+  <circle cx="496" cy="192" r="34" fill="#cbd5e1" stroke="#64748b" stroke-width="2.5"/>
+  <circle cx="496" cy="192" r="27" fill="#f59e0b"/>
+  <circle cx="492" cy="186" r="3" fill="#fef3c7"/>
+  <circle cx="504" cy="196" r="3" fill="#fef3c7"/>
+  <!-- Side steel tumbler -->
+  <rect x="652" y="198" width="60" height="84" rx="10" fill="url(#thali)" stroke="#64748b" stroke-width="2.5"/>
+  <ellipse cx="682" cy="200" rx="30" ry="9" fill="#93c5fd" stroke="#64748b" stroke-width="2"/>
+  <!-- Rising warm steam swirls -->
+  <g fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.65">
+    <path d="M300 144c-12-18 12-30 0-48"/>
+    <path d="M402 124c-12-18 12-30 0-48"/>
+    <path d="M490 146c-10-16 10-26 0-42"/>
+  </g>
+  <!-- Decorative leaf motifs bottom left -->
+  <ellipse cx="106" cy="272" rx="44" ry="86" transform="rotate(-28 106 272)" fill="#16a34a" fill-opacity="0.82"/>
+  <path d="M68 206l76 132" stroke="#bbf7d0" stroke-width="3" stroke-linecap="round"/>
+</svg>

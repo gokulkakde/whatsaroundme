@@ -1,0 +1,40 @@
+name: Pilot checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_HOST_AUTH_METHOD: trust
+          POSTGRES_DB: pilot
+        ports: ['5432:5432']
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 3s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres@localhost:5432/pilot
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run db:push && npx tsx src/db/seed.ts
+      - run: npm run lint
+      - run: npx next typegen && npm exec tsc -- --noEmit
+      - run: npx tsx --test src/features/local.test.ts
+      - run: npm run build
+      - run: |
+          npm start &
+          curl --retry 15 --retry-connrefused --retry-delay 2 -fsS http://localhost:3030/api/health
+          npx tsx --test tests/pilot.ts
+          node tests/browser.mjs
+          npm run test:journeys
+          npm run test:a11y
+          npm run test:load
+          npm run test:payments
+          npm run test:providers
+          npm run test:recovery

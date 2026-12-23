@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#ffffff"/>
+
+  <!-- (0,0) All Events: Sparkle calendar -->
+  <g transform="translate(0,0)">
+    <circle cx="50" cy="50" r="36" fill="#f1edff"/>
+    <rect x="28" y="32" width="44" height="40" rx="8" fill="#ffffff" stroke="#6141e8" stroke-width="3.5"/>
+    <path d="M28 45h44" stroke="#6141e8" stroke-width="3.5"/>
+    <path d="M39 25v12M61 25v12" stroke="#6141e8" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="40" cy="55" r="3" fill="#ff952d"/>
+    <circle cx="50" cy="55" r="3" fill="#6141e8"/>
+    <circle cx="60" cy="55" r="3" fill="#0ea5a4"/>
+    <circle cx="40" cy="64" r="3" fill="#6141e8"/>
+    <circle cx="50" cy="64" r="3" fill="#ff952d"/>
+    <circle cx="60" cy="64" r="3" fill="#6141e8"/>
+  </g>
+
+  <!-- (1,0) Bhandara: Warm steaming bowl -->
+  <g transform="translate(100,0)">
+    <circle cx="50" cy="50" r="36" fill="#fff3e6"/>
+    <path d="M25 52h50c0 14-11 24-25 24S25 66 25 52z" fill="#ff952d" stroke="#c25e00" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M22 52h56" stroke="#c25e00" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M34 45c0-6 4-7 4-13M50 44c0-7 4-8 4-15M66 45c0-6 4-7 4-13" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round"/>
+    <path d="M36 60c3 5 8 7 14 7" fill="none" stroke="#fff3e6" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- (2,0) Students: Graduation cap -->
+  <g transform="translate(200,0)">
+    <circle cx="50" cy="50" r="36" fill="#eef2ff"/>
+    <polygon points="50,28 80,43 50,58 20,43" fill="#6141e8" stroke="#4328b8" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M33 50v15c0 5 8 9 17 9s17-4 17-9V50" fill="#8b73f5" stroke="#4328b8" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M77 45v19" stroke="#ff952d" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="77" cy="66" r="4" fill="#ff952d"/>
+  </g>
+
+  <!-- (0,1) Religious: Traditional diya lamp -->
+  <g transform="translate(0,100)">
+    <circle cx="50" cy="50" r="36" fill="#fff7ed"/>
+    <path d="M50 23c6 9 11 15 11 22a11 11 0 1 1-22 0c0-7 5-13 11-22z" fill="#ff952d"/>
+    <path d="M50 32c3 5 5 8 5 12a5 5 0 1 1-10 0c0-4 2-7 5-12z" fill="#fde047"/>
+    <path d="M22 57c12-4 44-4 56 0-3 12-13 20-28 20S25 69 22 57z" fill="#d97706" stroke="#92400e" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M32 63h36" stroke="#fde68a" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- (1,1) Sports: Running shoe / trophy energy -->
+  <g transform="translate(100,100)">
+    <circle cx="50" cy="50" r="36" fill="#ecfdf5"/>
+    <path d="M34 30h32v14c0 10-7 17-16 17s-16-7-16-17V30z" fill="#10b981" stroke="#047857" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M34 35h-8c0 10 3 15 9 16M66 35h8c0 10-3 15-9 16" fill="none" stroke="#047857" stroke-width="3" stroke-linecap="round"/>
+    <path d="M50 61v10M39 73h22" stroke="#047857" stroke-width="3.5" stroke-linecap="round"/>
+    <polygon points="50,37 52.5,43 59,43.5 54,47.5 55.5,53.5 50,50 44.5,53.5 46,47.5 41,43.5 47.5,43" fill="#fef08a"/>
+  </g>
+
+  <!-- (2,1) Music: Beamed eighth notes -->
+  <g transform="translate(200,100)">
+    <circle cx="50" cy="50" r="36" fill="#fdf2f8"/>
+    <path d="M40 63V34l28-7v29" fill="none" stroke="#db2777" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M40 42l28-7" stroke="#6141e8" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="34" cy="63" rx="8" ry="6" transform="rotate(-15 34 63)" fill="#db2777"/>
+    <ellipse cx="62" cy="56" rx="8" ry="6" transform="rotate(-15 62 56)" fill="#6141e8"/>
+  </g>
+
+  <!-- (0,2) Welfare: Heart with care cross -->
+  <g transform="translate(0,200)">
+    <circle cx="50" cy="50" r="36" fill="#fef2f2"/>
+    <path d="M50 74S25 58 25 41a13 13 0 0 1 25-4 13 13 0 0 1 25 4c0 17-25 33-25 33z" fill="#ef4444" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M50 40v18M41 49h18" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- (1,2) Tech: Laptop with code brackets -->
+  <g transform="translate(100,200)">
+    <circle cx="50" cy="50" r="36" fill="#eff6ff"/>
+    <rect x="27" y="30" width="46" height="31" rx="5" fill="#1e293b" stroke="#2563eb" stroke-width="2.5"/>
+    <path d="M21 66h58l-4 7H25l-4-7z" fill="#93c5fd" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M43 40l-7 6 7 6M57 40l7 6-7 6M52 38l-4 15" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- (2,2) Fairs: Striped festival stall -->
+  <g transform="translate(200,200)">
+    <circle cx="50" cy="50" r="36" fill="#f5f3ff"/>
+    <path d="M29 47v26h42V47" fill="#fffbeb" stroke="#7c3aed" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M23 47l6-18h42l6 18z" fill="#f97316" stroke="#7c3aed" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M37 29l-3 18M50 29v18M63 29l3 18" stroke="#fef3c7" stroke-width="4"/>
+    <path d="M24 47c0 4 4 7 7 7s6-3 6-7c0 4 3 7 6.5 7s6.5-3 6.5-7c0 4 3 7 6.5 7s6.5-3 6.5-7c0 4 3 7 6 7s7-3 7-7" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+    <rect x="43" y="56" width="14" height="17" rx="2" fill="#8b5cf6"/>
+  </g>
+</svg>

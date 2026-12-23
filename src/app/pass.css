@@ -1,0 +1,378 @@
+.wallet {
+  max-width: 920px;
+  margin: 32px auto 60px;
+}
+.wallet h1 {
+  font-size: clamp(30px, 4vw, 45px);
+}
+.wallet > .empty svg {
+  margin: 0 auto 12px;
+  width: 42px;
+  height: 42px;
+  color: var(--purple);
+}
+.wallet > .empty p {
+  color: var(--muted);
+  margin: 10px 0 22px;
+}
+.wallet > .empty button {
+  margin: auto;
+}
+.passFrame {
+  border-radius: 24px;
+  padding: clamp(10px, 2.8vw, 34px);
+  margin: 26px 0;
+  background: var(--soft);
+  border: 1px solid var(--line);
+}
+.admission {
+  background: white;
+  color: #1c1b3c;
+  border-radius: 19px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 232px;
+  box-shadow: 0 12px 28px #271c6412;
+  overflow-wrap: anywhere;
+}
+.passTop {
+  color: white;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 26px 30px;
+  background: linear-gradient(116deg, #20174b 0%, #44249e 58%, #6941ec 100%);
+}
+.contours {
+  position: absolute;
+  right: -26px;
+  top: 0;
+  height: 100%;
+  z-index: -1;
+  opacity: 0.34;
+  color: #dbceff;
+}
+.passRow,
+.passRow b,
+.passRow span,
+.passActions,
+.passActions button,
+.passActions a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.passRow {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 23px;
+}
+.passRow b {
+  font-size: 21px;
+  letter-spacing: -1px;
+  font-weight: 850;
+}
+.passRow b svg {
+  width: 25px;
+  height: 25px;
+}
+.passRow span {
+  background: #ccfa99;
+  color: #1c4223;
+  font-weight: 800;
+  border-radius: 24px;
+  font-size: 12px;
+  padding: 6px 11px;
+}
+.passRow span svg {
+  width: 15px;
+  height: 15px;
+}
+.admission small,
+.stub strong {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  text-transform: uppercase;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.45px;
+  line-height: 1.5;
+  color: #676480;
+  margin-bottom: 4px;
+}
+.admission small svg {
+  width: 13px;
+  height: 13px;
+}
+.passTop small {
+  color: #e4defe;
+}
+.passTop h2 {
+  font-size: clamp(24px, 3vw, 35px);
+  font-weight: 810;
+  letter-spacing: -0.04em;
+  line-height: 1.18;
+  margin: 7px 0;
+}
+.byline {
+  font-size: 13px;
+  color: #eee8ff;
+}
+.passBody {
+  display: grid;
+  gap: 18px;
+  font-size: 15px;
+  font-weight: 750;
+  padding: 24px 30px;
+  line-height: 1.4;
+}
+.passFields {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 1.2fr 1fr;
+}
+.passBody p,
+.stub p {
+  font-size: 13px;
+  font-weight: 520;
+  color: #565570;
+  line-height: 1.6;
+}
+.passBody p {
+  border-bottom: 1px solid #eae8f2;
+  padding-bottom: 18px;
+}
+.stub {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  border-left: 2px dashed #d4d0e5;
+  background: #fbfaff;
+  text-align: center;
+  padding: 25px;
+}
+.stub:before,
+.stub:after {
+  content: "";
+  position: absolute;
+  left: -13px;
+  top: -12px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--soft);
+}
+.stub:after {
+  top: auto;
+  bottom: -12px;
+}
+.stub strong {
+  color: #5a3cce;
+  letter-spacing: 2.7px;
+}
+.stub canvas {
+  width: 168px !important;
+  height: 168px !important;
+  max-width: 100%;
+  margin: 14px auto 20px;
+  border: 1px solid #e8e5fa;
+  border-radius: 14px;
+}
+.stub code {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.55;
+  max-width: 164px;
+  letter-spacing: 0.5px;
+  word-break: break-all;
+}
+.stub p {
+  margin-top: 15px;
+  font-size: 12px;
+}
+.passActions {
+  flex-wrap: wrap;
+  margin-top: 24px;
+  gap: 10px 22px;
+  font-weight: 700;
+}
+.passActions button,
+.passActions a {
+  min-height: 40px;
+}
+.passActions button:last-child {
+  color: var(--purple);
+  margin-left: auto;
+}
+.passActions button.primary {
+  color: white;
+}
+.personal select {
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 5px 10px;
+  width: auto;
+}
+@media (min-width: 851px) and (max-width: 1250px) {
+  nav {
+    gap: 12px;
+  }
+  nav button {
+    font-size: 12px;
+    gap: 3px;
+  }
+  .location {
+    max-width: 135px;
+  }
+  .actions .outlineBtn {
+    font-size: 0;
+    gap: 0;
+    padding: 0 10px;
+  }
+  .bar {
+    gap: 8px;
+  }
+  .bar .actions span {
+    max-width: 68px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+@media (max-width: 850px) {
+  nav button {
+    font-size: clamp(9px, 2.7vw, 12px);
+    min-width: 0;
+    flex: 1;
+    white-space: normal;
+  }
+  nav {
+    gap: 1px;
+  }
+  nav button svg {
+    flex-shrink: 0;
+  }
+}
+@media (max-width: 700px) {
+  .wallet {
+    margin-top: 20px;
+  }
+  .wallet .tools {
+    gap: 5px;
+  }
+  .wallet .tools button {
+    padding: 0 9px;
+    font-size: 12px;
+  }
+  .admission {
+    grid-template-columns: 100%;
+  }
+  .passTop,
+  .passBody {
+    padding: 18px;
+  }
+  .passBody {
+    gap: 13px;
+    font-size: 13px;
+  }
+  .passFields {
+    gap: 12px;
+  }
+  .passRow {
+    margin-bottom: 14px;
+  }
+  .stub {
+    border: 0;
+    border-top: 2px dashed #d4d0e5;
+    padding: 18px;
+  }
+  .stub:before,
+  .stub:after {
+    left: -12px;
+    top: -13px;
+  }
+  .stub:after {
+    left: auto;
+    right: -12px;
+    bottom: auto;
+  }
+  .stub canvas {
+    margin: 8px auto;
+    width: 148px !important;
+    height: 148px !important;
+  }
+  .stub p {
+    margin-top: 8px;
+  }
+  .passActions {
+    font-size: 12px;
+    gap: 6px 13px;
+    margin-top: 14px;
+  }
+  .passActions .primary {
+    padding: 0 12px;
+  }
+}
+@media print {
+  body:has(.printing) * {
+    visibility: hidden;
+  }
+  body:has(.printing) *:not(:has(.printing), .printing, .printing *) {
+    display: none !important;
+  }
+  body:has(.printing) .printing,
+  body:has(.printing) .printing * {
+    visibility: visible;
+    print-color-adjust: exact;
+  }
+  body:has(.printing) .printing {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr) 230px;
+  }
+}
+
+.analytics {
+  padding: 18px 0;
+}
+.analytics h3 {
+  margin: 22px 0 10px;
+}
+.trend {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  align-items: end;
+  text-align: center;
+  gap: 8px;
+  font-size: 12px;
+}
+.trend b {
+  display: block;
+  background: var(--purple);
+  margin: 6px auto;
+  border-radius: 6px;
+  width: 60%;
+}
+.reportTable {
+  overflow: auto;
+  margin: 20px 0;
+}
+.reportTable table {
+  width: 100%;
+  text-align: left;
+}
+.reportTable th,
+.reportTable td {
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.reportTable caption {
+  text-align: left;
+  font-weight: 800;
+}
